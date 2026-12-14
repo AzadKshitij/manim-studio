@@ -64,9 +64,23 @@ Write the scene, watch it render live, and retime it on a timeline.
 > The images in `docs/assets/screenshots/` are placeholders. Replace them with real
 > captures using the same file names (PNG, about 1600 px wide for full-window shots).
 
+## Install
+
+One command on Windows, macOS and Linux, using [`uv`](https://docs.astral.sh/uv/)
+(which downloads Python 3.13 for you if you do not have it):
+
+```text
+uv tool install manimgl-studio
+manim-studio gui
+```
+
+With Python 3.13 already installed, `pipx install manimgl-studio` or
+`pip install manimgl-studio` work too. The PyPI name is `manimgl-studio`; the plain
+`manim-studio` package on PyPI is a different, unrelated project.
+
 ## Requirements
 
-- Python 3.13 and [`uv`](https://docs.astral.sh/uv/)
+- Python 3.13 (installed for you by `uv tool install`)
 - A working OpenGL 3.3 context (preview, traces, stills)
 - `ffmpeg` on `PATH` (video export only)
 - Optional: a LaTeX installation for `Tex` mobjects (`manim-studio latex install`

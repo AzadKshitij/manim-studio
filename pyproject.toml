@@ -1,5 +1,7 @@
 [project]
-name = "manim-studio"
+# "manim-studio" on PyPI is an unrelated project (a Manim CE GUI), so the distribution is
+# manimgl-studio. The import package, CLI commands and config dirs keep the manim-studio names.
+name = "manimgl-studio"
 version = "1.1.0"
 description = "Production-grade realtime editor for ManimGL scenes: live preview, timeline, export."
 readme = "README.md"
